@@ -1,0 +1,36 @@
+/* Exact Banner Black & Luxury Gold Theme */
+body {
+  background-color: #070707 !important;
+  color: #F5F5F4 !important;
+}
+
+.bg-gold {
+  background: linear-gradient(180deg, #F3D06B 0%, #D4A12A 45%, #8C6214 100%) !important;
+  color: #0A0A0A !important;
+  font-weight: 700 !important;
+  border: 1px solid #FBE38E !important;
+  box-shadow: 0 4px 18px rgba(212, 161, 42, 0.45) !important;
+  transition: all 0.3s ease !important;
+}
+
+.bg-gold:hover {
+  background: linear-gradient(180deg, #FBE38E 0%, #E5B53B 50%, #A67619 100%) !important;
+  box-shadow: 0 6px 24px rgba(251, 227, 142, 0.65) !important;
+  transform: translateY(-2px);
+}
+
+.text-gold, .text-gold-light {
+  background: linear-gradient(180deg, #FFF0A6 0%, #DFAC32 50%, #966914 100%);
+background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.banner-img {
+  width: 100%;
+  max-width: 1150px;
+  margin: 0 auto 2.5rem auto;
+  display: block;
+  border-radius: 16px;
+  border: 1px solid rgba(212, 161, 42, 0.35);
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.85);
+}
