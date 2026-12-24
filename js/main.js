@@ -46,7 +46,7 @@
       '<aside class="mobile-menu" id="mobile-menu" aria-label="Site menu" aria-hidden="true">',
       '  <div class="mobile-menu__head">',
       '    <a class="brand" href="index.html">',
-      '      <img class="brand__mark" src="assets/logo-mark.svg" width="38" height="38" alt="">',
+      '      <img class="brand__mark" src="assets/logo-mark-light.svg" width="38" height="38" alt="">',
       '      <span class="brand__text"><span class="brand__name">PAHARI</span><span class="brand__sub">NATURAL SHILAJIT</span></span>',
       "    </a>",
       '    <button type="button" class="icon-btn" data-menu-close aria-label="Close menu">' + I.close + "</button>",
